@@ -13,7 +13,7 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+<!-- bibliography tag disabled until first publication -->
 
 </div>
 
