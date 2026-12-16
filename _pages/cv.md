@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-cv_pdf: LindenLu_resume.pdf
+cv_pdf: /assets/pdf/LindenLu_resume.pdf
 cv_format: rendercv # options: rendercv, jsonresume
 description:
 toc:
