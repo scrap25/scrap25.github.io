@@ -1,6 +1,9 @@
 name: Deploy site
 
 on:
+  schedule:
+    - cron: '5 8 * * *'
+  workflow_dispatch:
   push:
     branches:
       - master
