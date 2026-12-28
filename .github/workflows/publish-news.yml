@@ -1,0 +1,20 @@
+name: Publish scheduled news
+on:
+  schedule:
+    - cron: '55 7 1 1 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish announcement_2
+        run: |
+          sed -i '/^published: false$/d' _news/announcement_2.md
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add _news/announcement_2.md
+          git commit -m 'Publish New Year news' || echo 'nothing to publish'
+          git push
