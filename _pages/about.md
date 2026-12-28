@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Signal processing &amp; control · Bay Area, CA
+# subtitle: Signal processing &amp; control · Bay Area, CA
 
 profile:
   align: right
