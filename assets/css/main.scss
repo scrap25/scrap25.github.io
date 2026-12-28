@@ -18,5 +18,5 @@
 @use "typograms";
 :root { --global-theme-color: #e67e22; --global-hover-color: #d35400; }
 html[data-theme='dark'] { --global-theme-color: #f39c12; --global-hover-color: #f5b041; }
-body { cursor: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='24' font-size='24'>&#129382;</text></svg>") 4 4, auto; }
-a, button { cursor: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='24' font-size='24'>&#129382;</text></svg>") 4 4, pointer; }
+body { cursor: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='24' font-size='24'>&%23129382;</text></svg>") 4 4, auto; }
+a, button { cursor: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32'><text y='24' font-size='24'>&%23129382;</text></svg>") 4 4, pointer; }
